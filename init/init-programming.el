@@ -1,3 +1,5 @@
+;; -*- mode: emacs-lisp; lexical-binding: t -*-
+
 ;; Web Mode
 
 (setq web-mode-markup-indent-offset 2)
