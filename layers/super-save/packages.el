@@ -1,4 +1,4 @@
-;;; packages.el --- super-save layer packages file for Spacemacs.
+;;; packages.el --- super-save layer packages file for Spacemacs.  -*- mode: emacs-lisp; lexical-binding: t -*-
 ;;
 ;; Copyright (c) 2012-2016 Mario Mainz & Contributors
 ;;

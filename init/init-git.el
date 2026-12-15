@@ -1,3 +1,5 @@
+;; -*- mode: emacs-lisp; lexical-binding: t -*-
+
 (defun read-secrets ()
   (-map 'cdr
         (--map (s-match "export \\([^=]+\\)='\\(.+\\)'" it)

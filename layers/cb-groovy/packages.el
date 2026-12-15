@@ -1,4 +1,4 @@
-;;; packages.el --- cb-groovy layer packages File for Spacemacs
+;;; packages.el --- cb-groovy layer packages File for Spacemacs  -*- mode: emacs-lisp; lexical-binding: t -*-
 ;;; Commentary:
 ;;; Code:
 
