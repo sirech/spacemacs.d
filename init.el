@@ -566,6 +566,7 @@ This function is called immediately after `dotspacemacs/init', before layer
 configuration.
 It is mostly for variables that should be set before packages are loaded.
 If you are unsure, try setting them in `dotspacemacs/user-config' first."
+  (setenv "MACOSX_DEPLOYMENT_TARGET" "27.0")
   (add-to-list 'load-path (expand-file-name "init" dotspacemacs-directory))
   )
 
