@@ -1,3 +1,5 @@
+;; -*- mode: emacs-lisp; lexical-binding: t -*-
+
 (defun unset-local-key (package key &optional given-suffix)
   "Unset a key in the local keymap mode for a package. Additionally,
 the default suffix for the mode map variable may be overwritten.

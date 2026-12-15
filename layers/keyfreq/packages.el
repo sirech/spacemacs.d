@@ -1,3 +1,5 @@
+;; -*- mode: emacs-lisp; lexical-binding: t -*-
+
 (setq keyfreq-packages '(keyfreq))
 
 (defun keyfreq/init-keyfreq ()
